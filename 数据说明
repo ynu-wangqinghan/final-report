@@ -1,0 +1,14 @@
+| 字段 | 含义 | 单位 / 取值 | 缺失情况 |
+| --- | --- | --- | --- |
+| customer_id | 客户编号 | 文本，唯一 | 无 |
+| age | 年龄 | 岁 | 缺 8 条 |
+| gender | 性别 | 男 / 女 | 无 |
+| city | 所在城市 | 昆明 / 曲靖 / 玉溪 / 大理 / 红河 / 昭通 | 缺 5 条 |
+| account_age_months | 开户时长 | 月 | 无 |
+| product_count | 持有产品数 | 个 | 无 |
+| balance | 账户平均余额 | 元 | 无 |
+| avg_monthly_spend | 月均消费 | 元 | 无 |
+| loan_flag | 是否有贷款 | 1 有 / 0 无 | 无 |
+| overdue_count | 逾期次数 | 次 | 无 |
+| is_default | 是否违约 | 1 是 / 0 否 | 无 |
+| risk_level | 风险等级 | 低 / 中 / 高 | 无 |
